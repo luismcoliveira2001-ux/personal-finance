@@ -4,10 +4,10 @@
 // é feita pelo Firebase Authentication + Firestore Security Rules.
 
 export const firebaseConfig = {
-  apiKey: "AIzaSyCyfe7HL5YwIb31ZEPfiOyBwTbZvl9aL98",
-  authDomain: "personalfinanceslo.firebaseapp.com",
-  projectId: "personalfinanceslo",
-  storageBucket: "personalfinanceslo.firebasestorage.app",
-  messagingSenderId: "48916997687",
-  appId: "1:48916997687:web:33d0a341b037f9073341b2"
+  apiKey: "COLOCA_AQUI",
+  authDomain: "COLOCA_AQUI.firebaseapp.com",
+  projectId: "COLOCA_AQUI",
+  storageBucket: "COLOCA_AQUI.firebasestorage.app",
+  messagingSenderId: "COLOCA_AQUI",
+  appId: "COLOCA_AQUI"
 };

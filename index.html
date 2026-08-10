@@ -27,6 +27,15 @@
       </form>
       <div id="authError" class="auth-error"></div>
       <p class="auth-note">A app só funciona depois de configurares o Firebase conforme o README.</p>
+      <details class="diagnostic-help">
+        <summary>Se “Criar conta” der erro</summary>
+        <ol>
+          <li>Firebase Console → Authentication → Sign-in method → ativa <strong>Email/Password</strong>.</li>
+          <li>Firestore Database → cria a base de dados.</li>
+          <li>Firestore → Rules → publica as regras do ficheiro <strong>firestore.rules</strong>.</li>
+          <li>Confirma que <strong>firebase-config.js</strong> tem exatamente os valores da tua Web App.</li>
+        </ol>
+      </details>
     </div>
   </div>
 
